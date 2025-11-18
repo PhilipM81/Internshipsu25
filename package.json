@@ -1,0 +1,26 @@
+{
+  "name": "tiktok-video-splitter-agent",
+  "version": "1.0.0",
+  "description": "Automated agent that splits videos into 3 parts and posts them on TikTok at scheduled times",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tiktok",
+    "video",
+    "automation",
+    "scheduling"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "fluent-ffmpeg": "^2.1.3",
+    "axios": "^1.6.2",
+    "form-data": "^4.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
